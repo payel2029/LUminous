@@ -1,0 +1,416 @@
+Data Type,Question (Variations),Answer,Category
+The Corpus,What is the total fee for B.Sc. in CSE?,"The total fee for the B.Sc. in CSE program (160 credits) is Tk. 5,15,764.",Fees
+The Variation,CSE te total koto taka lage?,"The total fee for the B.Sc. in CSE program (160 credits) is Tk. 5,15,764.",Fees
+The Variation,Full course fee for CSE department?,"The total fee for the B.Sc. in CSE program (160 credits) is Tk. 5,15,764.",Fees
+The Variation,CSE-r purapuri koto khoroch?,"The total fee for the B.Sc. in CSE program (160 credits) is Tk. 5,15,764.",Fees
+The Corpus,What are the admission requirements for Bachelor's programs?,"Minimum GPA 2.5 in both SSC & HSC. If GPA is 2.0 in one, the aggregate must be 6.0. Engineering requires Math & Physics.",Admission
+The Variation,Honors-e bhorit hote ki ki lage?,"Minimum GPA 2.5 in both SSC & HSC. If GPA is 2.0 in one, the aggregate must be 6.0. Engineering requires Math & Physics.",Admission
+The Variation,Minimum GPA for undergraduate at LU?,"Minimum GPA 2.5 in both SSC & HSC. If GPA is 2.0 in one, the aggregate must be 6.0. Engineering requires Math & Physics.",Admission
+The Variation,SSC/HSC-te koto GPA thakle bhorit houya jabe?,"Minimum GPA 2.5 in both SSC & HSC. If GPA is 2.0 in one, the aggregate must be 6.0. Engineering requires Math & Physics.",Admission
+The Corpus,What is the scholarship for GPA 5.00 in both SSC & HSC?,Students with GPA 5.00 in both SSC and HSC are eligible for a 40% tuition waiver.,Scholarship
+The Variation,Duitatei A+ thakle koto waiver pabo?,Students with GPA 5.00 in both SSC and HSC are eligible for a 40% tuition waiver.,Scholarship
+The Variation,GPA 5 scholarship details?,Students with GPA 5.00 in both SSC and HSC are eligible for a 40% tuition waiver.,Scholarship
+The Variation,SSC ar HSC-te GPA 5 thakle chhar koto?,Students with GPA 5.00 in both SSC and HSC are eligible for a 40% tuition waiver.,Scholarship
+The Corpus,What is the waiver for Golden GPA 5.00 in both?,Golden GPA 5.00 in both SSC and HSC provides a 60% tuition waiver.,Scholarship
+The Variation,Golden A+ thakle koto waiver?,Golden GPA 5.00 in both SSC and HSC provides a 60% tuition waiver.,Scholarship
+The Variation,Double Golden GPA 5 scholarship?,Golden GPA 5.00 in both SSC and HSC provides a 60% tuition waiver.,Scholarship
+The Variation,Golden GPA 5 scholarship percentage koto?,Golden GPA 5.00 in both SSC and HSC provides a 60% tuition waiver.,Scholarship
+The Corpus,How many semesters/trimesters are in a year?,"Most programs have 3 trimesters (Spring, Summer, Fall). Architecture and Civil Engineering have 2 semesters (Spring, Summer).",Academic
+The Variation,Bochore koita semester hoy?,"Most programs have 3 trimesters (Spring, Summer, Fall). Architecture and Civil Engineering have 2 semesters (Spring, Summer).",Academic
+The Variation,Trimester system-er details ki?,"Most programs have 3 trimesters (Spring, Summer, Fall). Architecture and Civil Engineering have 2 semesters (Spring, Summer).",Academic
+The Variation,How many intakes per year?,"Most programs have 3 trimesters (Spring, Summer, Fall). Architecture and Civil Engineering have 2 semesters (Spring, Summer).",Academic
+The Corpus,What is the pass mark and grading for A+?,80% and above is A+ (4.00). The minimum passing grade is D (2.00) for 40-44% marks.,Academic
+The Variation,Koto marks-e A+ pawa jay?,80% and above is A+ (4.00). The minimum passing grade is D (2.00) for 40-44% marks.,Academic
+The Variation,LU-r pass marks koto?,80% and above is A+ (4.00). The minimum passing grade is D (2.00) for 40-44% marks.,Academic
+The Variation,Grading system-er table-ta kemon?,80% and above is A+ (4.00). The minimum passing grade is D (2.00) for 40-44% marks.,Academic
+The Corpus,What is the readmission policy?,Students not registering for two consecutive semesters must apply for readmission with a fee.,Academic
+The Variation,2 semester drop dile ki kora lage?,Students not registering for two consecutive semesters must apply for readmission with a fee.,Academic
+The Variation,Readmission-er rules ki?,Students not registering for two consecutive semesters must apply for readmission with a fee.,Academic
+The Variation,Gap thakle abar bhorit houyar niyom?,Students not registering for two consecutive semesters must apply for readmission with a fee.,Academic
+The Corpus,Is there a library fee at admission?,"Yes, it is a one-time fee: Tk. 1500 for undergraduate and Tk. 1000 for graduate students.",Fees
+The Variation,Library fee koto?,"Yes, it is a one-time fee: Tk. 1500 for undergraduate and Tk. 1000 for graduate students.",Fees
+The Variation,Library-r jonno ki alada taka deya lage?,"Yes, it is a one-time fee: Tk. 1500 for undergraduate and Tk. 1000 for graduate students.",Fees
+The Variation,One-time library fee details?,"Yes, it is a one-time fee: Tk. 1500 for undergraduate and Tk. 1000 for graduate students.",Fees
+The Corpus,What is the total fee for BBA?,"The total fee for the BBA program (141 credits) is Tk. 4,90,264.",Fees
+The Variation,BBA-r full course fee koto?,"The total fee for the BBA program (141 credits) is Tk. 4,90,264.",Fees
+The Variation,Leading university-te BBA porte koto khoroch hoy?,"The total fee for the BBA program (141 credits) is Tk. 4,90,264.",Fees
+The Variation,BBA total credit and cost?,"The total fee for the BBA program (141 credits) is Tk. 4,90,264.",Fees
+The Corpus,What is the admission fee for undergraduate programs?,"The one-time admission fee for undergraduate programs is Tk. 22,000.",Fees
+The Variation,Bhorit hote prothome koto taka deya lage?,"The one-time admission fee for undergraduate programs is Tk. 22,000.",Fees
+The Variation,Admission fee koto honors-e?,"The one-time admission fee for undergraduate programs is Tk. 22,000.",Fees
+The Variation,One-time admission cost details?,"The one-time admission fee for undergraduate programs is Tk. 22,000.",Fees
+The Corpus,What is the waiver for female students?,All female students are eligible for a 10% tuition fee waiver.,Scholarship
+The Variation,Meyeder jonno ki kono special chhar ache?,All female students are eligible for a 10% tuition fee waiver.,Scholarship
+The Variation,Female waiver percentage koto?,All female students are eligible for a 10% tuition fee waiver.,Scholarship
+The Variation,"Ami ekjon female student, ami ki kono scholarship pabo?",All female students are eligible for a 10% tuition fee waiver.,Scholarship
+The Corpus,What is the attendance policy to sit for exams?,A student must have a minimum of 50% class attendance to be eligible for the semester final examinations.,Academic
+The Variation,Exam-e boshte hoile class attendance koto lage?,A student must have a minimum of 50% class attendance to be eligible for the semester final examinations.,Academic
+The Variation,Koto percent attendance thaka dorkar?,A student must have a minimum of 50% class attendance to be eligible for the semester final examinations.,Academic
+The Variation,Attendance kom hoile ki exam deya jay?,A student must have a minimum of 50% class attendance to be eligible for the semester final examinations.,Academic
+The Corpus,What is the credit transfer policy?,"A maximum of 40% credits can be transferred from other UGC-approved institutions, provided the student has a minimum GPA of 2.75 in those courses.",Academic
+The Variation,Onno varsity theke LU-te transfer houyar niyom ki?,"A maximum of 40% credits can be transferred from other UGC-approved institutions, provided the student has a minimum GPA of 2.75 in those courses.",Academic
+The Variation,Credit transfer korte hoile koto GPA lage?,"A maximum of 40% credits can be transferred from other UGC-approved institutions, provided the student has a minimum GPA of 2.75 in those courses.",Academic
+The Variation,Koto percent credit transfer kora jay?,"A maximum of 40% credits can be transferred from other UGC-approved institutions, provided the student has a minimum GPA of 2.75 in those courses.",Academic
+The Corpus,How can I change my department or program?,Students can change their department within one year of admission by applying to the Registrar with permission from both departments.,Administrative
+The Variation,Department change korbo kibhabe?,Students can change their department within one year of admission by applying to the Registrar with permission from both departments.,Administrative
+The Variation,Ek program theke arek programme jaoar niyom ki?,Students can change their department within one year of admission by applying to the Registrar with permission from both departments.,Administrative
+The Variation,Can I switch my major after one year?,Students can change their department within one year of admission by applying to the Registrar with permission from both departments.,Administrative
+The Corpus,What is the medium of instruction at LU?,"English is the official medium of instruction, examination, and the campus language at Leading University.",Academic
+The Variation,LU-te ki English-e porano hoy?,"English is the official medium of instruction, examination, and the campus language at Leading University.",Academic
+The Variation,Medium of instruction ki?,"English is the official medium of instruction, examination, and the campus language at Leading University.",Academic
+The Variation,Class ki Bangla-te hoy naki English-e?,"English is the official medium of instruction, examination, and the campus language at Leading University.",Academic
+The Corpus,What is the total fee for M.Sc. in CSE (CSE background)?,"For students with a CSE background, the total fee for M.Sc. in CSE (36 credits) is Tk. 1,03,200.",Fees
+The Variation,CSE background thakle Masters-e koto taka lage?,"For students with a CSE background, the total fee for M.Sc. in CSE (36 credits) is Tk. 1,03,200.",Fees
+The Variation,M.Sc in CSE total cost for LU graduates?,"For students with a CSE background, the total fee for M.Sc. in CSE (36 credits) is Tk. 1,03,200.",Fees
+The Variation,Masters in CSE fee structure ki?,"For students with a CSE background, the total fee for M.Sc. in CSE (36 credits) is Tk. 1,03,200.",Fees
+The Corpus,What is the fee for M.Sc. in CSE for non-CSE students?,"For students from a non-CSE background, the total fee for M.Sc. in CSE (57 credits) is Tk. 1,54,250.",Fees
+The Variation,Non-CSE background theke M.Sc in CSE korle koto lage?,"For students from a non-CSE background, the total fee for M.Sc. in CSE (57 credits) is Tk. 1,54,250.",Fees
+The Variation,CSE chhara onno sub theke Masters-e khoroch koto?,"For students from a non-CSE background, the total fee for M.Sc. in CSE (57 credits) is Tk. 1,54,250.",Fees
+The Variation,M.Sc in CSE (Non-CSE) total credits and fees?,"For students from a non-CSE background, the total fee for M.Sc. in CSE (57 credits) is Tk. 1,54,250.",Fees
+The Corpus,What are the rules for the Chancellor's Gold Medal?,The Chancellor's Gold Medal is awarded to the academically best graduate considering all undergraduate programs under all faculties.,Awards
+The Variation,Chancellor Gold Medal pabaar niyom ki?,The Chancellor's Gold Medal is awarded to the academically best graduate considering all undergraduate programs under all faculties.,Awards
+The Variation,Who gets the Chancellor's Gold Medal at LU?,The Chancellor's Gold Medal is awarded to the academically best graduate considering all undergraduate programs under all faculties.,Awards
+The Variation,Varsity-r shobcheye boro award konta?,The Chancellor's Gold Medal is awarded to the academically best graduate considering all undergraduate programs under all faculties.,Awards
+The Corpus,"What is a ""Make-up Examination""?",Students who miss Mid-term or Final exams due to unavoidable circumstances can sit for a Make-up exam within 10 days of the regular exam.,Academic
+The Variation,Exam miss korle ki kora jay?,Students who miss Mid-term or Final exams due to unavoidable circumstances can sit for a Make-up exam within 10 days of the regular exam.,Academic
+The Variation,Makeup exam kobe hoy?,Students who miss Mid-term or Final exams due to unavoidable circumstances can sit for a Make-up exam within 10 days of the regular exam.,Academic
+The Variation,"I missed my midterm, what can I do?",Students who miss Mid-term or Final exams due to unavoidable circumstances can sit for a Make-up exam within 10 days of the regular exam.,Academic
+The Corpus,Can I improve my grade in a course?,Students with a grade below B can retake the course for improvement. Undergraduate students can improve a maximum of 8 courses.,Academic
+The Variation,Grade improve korar rules ki?,Students with a grade below B can retake the course for improvement. Undergraduate students can improve a maximum of 8 courses.,Academic
+The Variation,B-er niche grade pele ki man-unnayan deya jay?,Students with a grade below B can retake the course for improvement. Undergraduate students can improve a maximum of 8 courses.,Academic
+The Variation,How many courses can I take for improvement?,Students with a grade below B can retake the course for improvement. Undergraduate students can improve a maximum of 8 courses.,Academic
+The Corpus,"What is the ""Supplementary Examination""?",Final semester students who failed or dropped up to 12 credits can appear for supplementary exams 15 days after the final results.,Academic
+The Variation,Supplementary exam kara dite pare?,Final semester students who failed or dropped up to 12 credits can appear for supplementary exams 15 days after the final results.,Academic
+The Variation,Last semester-e fail korle ki supplementary deya jay?,Final semester students who failed or dropped up to 12 credits can appear for supplementary exams 15 days after the final results.,Academic
+The Variation,Rules for final year supplementary exams?,Final semester students who failed or dropped up to 12 credits can appear for supplementary exams 15 days after the final results.,Academic
+The Corpus,What is the total fee for Bachelor of Architecture?,"The total fee for Bachelor of Architecture (198 credits) is Tk. 7,01,164.",Fees
+The Variation,Architecture-e porthe mot koto taka lage?,"The total fee for Bachelor of Architecture (198 credits) is Tk. 7,01,164.",Fees
+The Variation,B.Arch program-er total cost koto?,"The total fee for Bachelor of Architecture (198 credits) is Tk. 7,01,164.",Fees
+The Variation,Architecture total credit and fee structure?,"The total fee for Bachelor of Architecture (198 credits) is Tk. 7,01,164.",Fees
+The Corpus,What is the total fee for Civil Engineering?,"The total fee for Civil Engineering (164 credits) is Tk. 5,66,224.",Fees
+The Variation,Civil-e bhorit hote purapuri koto khoroch hoy?,"The total fee for Civil Engineering (164 credits) is Tk. 5,66,224.",Fees
+The Variation,Total cost for B.Sc in Civil Engineering?,"The total fee for Civil Engineering (164 credits) is Tk. 5,66,224.",Fees
+The Variation,Civil Engineering credit hours and price?,"The total fee for Civil Engineering (164 credits) is Tk. 5,66,224.",Fees
+The Corpus,What is the total fee for LL.B (Hons)?,"The total fee for the LL.B (Hons) program (141 credits) is Tk. 4,47,964.",Fees
+The Variation,Law porte koto taka lagbe?,"The total fee for the LL.B (Hons) program (141 credits) is Tk. 4,47,964.",Fees
+The Variation,LLB total course fee details?,"The total fee for the LL.B (Hons) program (141 credits) is Tk. 4,47,964.",Fees
+The Variation,Leading university-te law-r khoroch koto?,"The total fee for the LL.B (Hons) program (141 credits) is Tk. 4,47,964.",Fees
+The Corpus,What is the tuition fee for Islamic Studies?,"For Islamic Studies, the total fee is Tk. 1,65,764, with a tuition fee of only Tk. 200 per credit.",Fees
+The Variation,Islamic studies-e credit fee koto?,"For Islamic Studies, the total fee is Tk. 1,65,764, with a tuition fee of only Tk. 200 per credit.",Fees
+The Variation,Islamic studies-er total khoroch ki khub kom?,"For Islamic Studies, the total fee is Tk. 1,65,764, with a tuition fee of only Tk. 200 per credit.",Fees
+The Variation,BA in Islamic Studies fee structure?,"For Islamic Studies, the total fee is Tk. 1,65,764, with a tuition fee of only Tk. 200 per credit.",Fees
+The Corpus,"What is the ""Reading Course"" policy?",Dropped-out or failed students who don't fit other exam requirements can take Reading Courses (100 marks exam) with special permission.,Academic
+The Variation,Reading course kara nite pare?,Dropped-out or failed students who don't fit other exam requirements can take Reading Courses (100 marks exam) with special permission.,Academic
+The Variation,Reading course-er marks distribution kemon?,Dropped-out or failed students who don't fit other exam requirements can take Reading Courses (100 marks exam) with special permission.,Academic
+The Variation,Can I take a reading course if my registration expired?,Dropped-out or failed students who don't fit other exam requirements can take Reading Courses (100 marks exam) with special permission.,Academic
+The Corpus,"What is the ""Overlapped Examination"" rule?","If two exams fall at the same time, the overlapped exam will be conducted separately, similar to a make-up examination.",Academic
+The Variation,Ek-i shomoy dui exam porle ki hobe?,"If two exams fall at the same time, the overlapped exam will be conducted separately, similar to a make-up examination.",Academic
+The Variation,Overlap exam-er niyom ki?,"If two exams fall at the same time, the overlapped exam will be conducted separately, similar to a make-up examination.",Academic
+The Variation,"My exam dates are overlapping, what is the solution?","If two exams fall at the same time, the overlapped exam will be conducted separately, similar to a make-up examination.",Academic
+The Corpus,What is the transport fee for undergraduate programs?,"The transport fee for most undergraduate programs is Tk. 3,500 per semester, except for LLB which is Tk. 5,250.",Fees
+The Variation,Bus vhara koto?,"The transport fee for most undergraduate programs is Tk. 3,500 per semester, except for LLB which is Tk. 5,250.",Fees
+The Variation,LLB-r transport fee koto?,"The transport fee for most undergraduate programs is Tk. 3,500 per semester, except for LLB which is Tk. 5,250.",Fees
+The Corpus,Is there a waiver for siblings studying at LU?,"Yes, for the admission of a second child of the same parents, a 30% provisional tuition waiver is provided.",Scholarship
+The Variation,Bhai-bon ekshathe porle ki kono chhar ache?,"Yes, for the admission of a second child of the same parents, a 30% provisional tuition waiver is provided.",Scholarship
+The Variation,Sibling waiver details?,"Yes, for the admission of a second child of the same parents, a 30% provisional tuition waiver is provided.",Scholarship
+The Corpus,What is the special waiver for tribal or disabled students?,"There is a 10% special waiver for children of teachers, tribal students, and physically disabled students.",Scholarship
+The Variation,Protibondhi ba tribal der jonno ki kono chhar ache?,"There is a 10% special waiver for children of teachers, tribal students, and physically disabled students.",Scholarship
+The Variation,Special waiver criteria ki ki?,"There is a 10% special waiver for children of teachers, tribal students, and physically disabled students.",Scholarship
+The Corpus,What is the total fee for MA in English?,"The total fee for the MA in English program (42 credits) is Tk. 95,000.",Fees
+The Variation,English-e Masters porte koto taka lage?,"The total fee for the MA in English program (42 credits) is Tk. 95,000.",Fees
+The Variation,MA in English total cost?,"The total fee for the MA in English program (42 credits) is Tk. 95,000.",Fees
+The Corpus,What is the maximum duration to complete an undergraduate degree?,"For a 4-year undergraduate program, studentship is valid for a maximum of 8 years from the date of registration.",Academic
+The Variation,Honors shesh korte maximum koto bochor pawa jay?,"For a 4-year undergraduate program, studentship is valid for a maximum of 8 years from the date of registration.",Academic
+The Variation,Studentship validity koto din?,"For a 4-year undergraduate program, studentship is valid for a maximum of 8 years from the date of registration.",Academic
+The Corpus,"What is the ""Vice Chancellor's Gold Medal""?","It is awarded to the academically best graduate in each faculty, excluding the recipient of the Chancellor's Gold Medal.",Awards
+The Variation,VC Gold Medal kara pay?,"It is awarded to the academically best graduate in each faculty, excluding the recipient of the Chancellor's Gold Medal.",Awards
+The Variation,Faculty-te top korle ki award pawa jay?,"It is awarded to the academically best graduate in each faculty, excluding the recipient of the Chancellor's Gold Medal.",Awards
+The Corpus,What is the total fee for the Master in Public Health (MPH)?,"The total fee for the MPH program (60 credits) is Tk. 1,74,000.",Fees
+The Variation,MPH porte koto taka lage?,"The total fee for the MPH program (60 credits) is Tk. 1,74,000.",Fees
+The Variation,Master in Public Health-er total cost koto?,"The total fee for the MPH program (60 credits) is Tk. 1,74,000.",Fees
+The Variation,Leading University MPH fee structure?,"The total fee for the MPH program (60 credits) is Tk. 1,74,000.",Fees
+The Corpus,What is the total fee for the LLM program?,"The total fee for the LLM (42 credits) program is Tk. 1,01,300.",Fees
+The Variation,LLB-r por Masters (LLM) e koto taka lage?,"The total fee for the LLM (42 credits) program is Tk. 1,01,300.",Fees
+The Variation,LLM program total fee koto?,"The total fee for the LLM (42 credits) program is Tk. 1,01,300.",Fees
+The Variation,Master of Laws credit and cost details?,"The total fee for the LLM (42 credits) program is Tk. 1,01,300.",Fees
+The Corpus,How are students selected for admission?,Selection is based on past academic achievements and/or admission test scores.,Admission
+The Variation,Admission test ki deya-i lage?,Selection is based on past academic achievements and/or admission test scores.,Admission
+The Variation,Selection process kemon admission-er jonno?,Selection is based on past academic achievements and/or admission test scores.,Admission
+The Variation,Do I need to sit for an exam to get admitted?,Selection is based on past academic achievements and/or admission test scores.,Admission
+The Corpus,What are the rules for using calculators in exams?,"Simple calculators are allowed, but digital diaries or programmable calculators are strictly prohibited.",Academic
+The Variation,Exam hall-e ki calculator use kora jay?,"Simple calculators are allowed, but digital diaries or programmable calculators are strictly prohibited.",Academic
+The Variation,Scientific calculator ki allow kora hoy?,"Simple calculators are allowed, but digital diaries or programmable calculators are strictly prohibited.",Academic
+The Variation,Programmable calculator niye ki exam deya jabe?,"Simple calculators are allowed, but digital diaries or programmable calculators are strictly prohibited.",Academic
+The Corpus,"What is the ""Founder's Gold Medal""?",It is awarded to the academically best post-graduate (Masters) student under each faculty.,Awards
+The Variation,Masters-er top student-der ki medal deya hoy?,It is awarded to the academically best post-graduate (Masters) student under each faculty.,Awards
+The Variation,Founder's Gold Medal pabaar criteria ki?,It is awarded to the academically best post-graduate (Masters) student under each faculty.,Awards
+The Variation,Who is eligible for the Founder's Gold Medal?,It is awarded to the academically best post-graduate (Masters) student under each faculty.,Awards
+The Corpus,What are the requirements for a Master's degree?,Applicants must fulfill undergraduate requirements and have a minimum GPA of 2.0 (or 2.5 in some cases) at the Bachelor's level.,Admission
+The Variation,Masters-e bhorit hote Bachelor-e koto GPA lage?,Applicants must fulfill undergraduate requirements and have a minimum GPA of 2.0 (or 2.5 in some cases) at the Bachelor's level.,Admission
+The Variation,Honours shesh kore Masters-e admission-er rules ki?,Applicants must fulfill undergraduate requirements and have a minimum GPA of 2.0 (or 2.5 in some cases) at the Bachelor's level.,Admission
+The Variation,Graduate program eligibility for LU?,Applicants must fulfill undergraduate requirements and have a minimum GPA of 2.0 (or 2.5 in some cases) at the Bachelor's level.,Admission
+The Corpus,What are the components of grading and performance evaluation?,"Grading includes Attendance (5%), Tutorial Exams (10%), Assignments/Presentation/Viva (15%), Mid-Term (30%), and Semester Final (40%).",Academic
+The Variation,Exam-er marks distribution kemon?,"Grading includes Attendance (5%), Tutorial Exams (10%), Assignments/Presentation/Viva (15%), Mid-Term (30%), and Semester Final (40%).",Academic
+The Variation,Assignment ar attendance-e koto marks thake?,"Grading includes Attendance (5%), Tutorial Exams (10%), Assignments/Presentation/Viva (15%), Mid-Term (30%), and Semester Final (40%).",Academic
+The Variation,Tutorial ar midterm-er weightage koto?,"Grading includes Attendance (5%), Tutorial Exams (10%), Assignments/Presentation/Viva (15%), Mid-Term (30%), and Semester Final (40%).",Academic
+The Corpus,What is the policy for course withdrawal?,Withdrawal of course registration must be made in due time following the required procedures of the university.,Academic
+The Variation,Course withdraw korar niyom ki?,Withdrawal of course registration must be made in due time following the required procedures of the university.,Academic
+The Variation,Can I drop or withdraw from a registered course?,Withdrawal of course registration must be made in due time following the required procedures of the university.,Academic
+The Variation,Registration cancel ba withdraw-er deadline kobe?,Withdrawal of course registration must be made in due time following the required procedures of the university.,Academic
+The Corpus,How much course load can a student take per semester?,"A student can register for a maximum of 150% of the normal credit load offered in a semester, usually for clearing dropped or failed courses.",Academic
+The Variation,Ekta semester-e maximum koita credit neya jay?,"A student can register for a maximum of 150% of the normal credit load offered in a semester, usually for clearing dropped or failed courses.",Academic
+The Variation,Extra credit ba overload neyar rules ki?,"A student can register for a maximum of 150% of the normal credit load offered in a semester, usually for clearing dropped or failed courses.",Academic
+The Variation,Normal load-er baire koto percent credit neya jay?,"A student can register for a maximum of 150% of the normal credit load offered in a semester, usually for clearing dropped or failed courses.",Academic
+The Corpus,How can students check their semester grade reports?,"Students can check their results, grade sheets, and transcripts online through the university's portal.",Academic
+The Variation,Result online-e kibhabe dekhbo?,"Students can check their results, grade sheets, and transcripts online through the university's portal.",Academic
+The Variation,Grade sheet ba transcript kothay pawa jay?,"Students can check their results, grade sheets, and transcripts online through the university's portal.",Academic
+The Variation,Can I see my results on the university website?,"Students can check their results, grade sheets, and transcripts online through the university's portal.",Academic
+The Corpus,What is the one-time library fee for graduate students?,"For graduate (Master's) programs, the one-time library fee is Tk. 1,000.",Fees
+The Variation,Masters-e library fee koto?,"For graduate (Master's) programs, the one-time library fee is Tk. 1,000.",Fees
+The Variation,Graduate library fee details?,"For graduate (Master's) programs, the one-time library fee is Tk. 1,000.",Fees
+The Variation,Masters admission-er shomoy library-r jonno koto deya lage?,"For graduate (Master's) programs, the one-time library fee is Tk. 1,000.",Fees
+The Corpus,What is the registration procedure for existing students?,"Existing students must apply online for course registration, wait for departmental approval, and then make the payment online or via the designated bank.",Registration
+The Variation,Puraton student-ra registration kibhabe korbe?,"Existing students must apply online for course registration, wait for departmental approval, and then make the payment online or via the designated bank.",Registration
+The Variation,Registration process for existing students?,"Existing students must apply online for course registration, wait for departmental approval, and then make the payment online or via the designated bank.",Registration
+The Variation,Online-e course registration korar niyom ki?,"Existing students must apply online for course registration, wait for departmental approval, and then make the payment online or via the designated bank.",Registration
+The Corpus,What happens if a student misses a tutorial or mid-term?,"Missing these exams may lead to a loss of marks, as answer scripts are usually shown to students immediately after assessment for transparency.",Academic
+The Variation,Tutorial ba midterm miss korle ki hobe?,"Missing these exams may lead to a loss of marks, as answer scripts are usually shown to students immediately after assessment for transparency.",Academic
+The Variation,Marks distribution for internal evaluation?,"Missing these exams may lead to a loss of marks, as answer scripts are usually shown to students immediately after assessment for transparency.",Academic
+The Variation,Can I see my mid-term script?,"Missing these exams may lead to a loss of marks, as answer scripts are usually shown to students immediately after assessment for transparency.",Academic
+The Corpus,What is the policy for students with low CGPA?,Failure to maintain satisfactory progress (usually a CGPA of 2.50 for degrees) may result in the loss of financial aid or scholarships.,Academic
+The Variation,CGPA kom thakle ki waiver chole jabe?,Failure to maintain satisfactory progress (usually a CGPA of 2.50 for degrees) may result in the loss of financial aid or scholarships.,Academic
+The Variation,Scholarship maintain korar minimum CGPA koto?,Failure to maintain satisfactory progress (usually a CGPA of 2.50 for degrees) may result in the loss of financial aid or scholarships.,Academic
+The Variation,What is the minimum CGPA for degree eligibility?,Failure to maintain satisfactory progress (usually a CGPA of 2.50 for degrees) may result in the loss of financial aid or scholarships.,Academic
+The Corpus,How can students apply for readmission?,Students who do not register for two consecutive semesters must submit an application for readmission along with the required fee.,Administrative
+The Variation,Readmission-er jonno kothay apply korte hoy?,Students who do not register for two consecutive semesters must submit an application for readmission along with the required fee.,Administrative
+The Variation,Process for getting readmitted after a gap?,Students who do not register for two consecutive semesters must submit an application for readmission along with the required fee.,Administrative
+The Variation,Gap thakle abar bhorit houyar application kibhabe dibo?,Students who do not register for two consecutive semesters must submit an application for readmission along with the required fee.,Administrative
+The Corpus,What is the total fee for Master in Islamic Studies?,"The total fee for MA in Islamic Studies (60 credits) is Tk. 57,000.",Fees
+The Variation,Islamic Studies-e Masters porte koto lage?,"The total fee for MA in Islamic Studies (60 credits) is Tk. 57,000.",Fees
+The Variation,Masters in Islamic Studies fee structure?,"The total fee for MA in Islamic Studies (60 credits) is Tk. 57,000.",Fees
+The Variation,Islamic studies graduate program-er khoroch koto?,"The total fee for MA in Islamic Studies (60 credits) is Tk. 57,000.",Fees
+The Corpus,What is the policy for Credit Transfer from other institutions?,A student must complete at least 60% of total credits at LU to obtain a degree. Maximum 40% credits can be accepted as transfer.,Academic
+The Variation,Onno varsity theke asle LU-te koto credit transfer kora jay?,A student must complete at least 60% of total credits at LU to obtain a degree. Maximum 40% credits can be accepted as transfer.,Academic
+The Variation,Credit transfer-er limit koto?,A student must complete at least 60% of total credits at LU to obtain a degree. Maximum 40% credits can be accepted as transfer.,Academic
+The Variation,Maximum koto percent credit transfer allow kora hoy?,A student must complete at least 60% of total credits at LU to obtain a degree. Maximum 40% credits can be accepted as transfer.,Academic
+The Corpus,What is the minimum GPA required for a course to be transferred?,"To transfer a course, a student must obtain at least a Grade Point of 2.75 on a scale of 4.00.",Academic
+The Variation,Credit transfer korte course-e minimum koto grade lage?,"To transfer a course, a student must obtain at least a Grade Point of 2.75 on a scale of 4.00.",Academic
+The Variation,2.75 er niche thakle ki credit transfer hobe?,"To transfer a course, a student must obtain at least a Grade Point of 2.75 on a scale of 4.00.",Academic
+The Variation,Minimum GPA for course waiver or transfer?,"To transfer a course, a student must obtain at least a Grade Point of 2.75 on a scale of 4.00.",Academic
+The Corpus,When can a student sit for a Supplementary Examination?,Final semester students who dropped or failed up to 12 credits can sit for supplementary exams 15 days after the result publication.,Academic
+The Variation,Supplementary exam kobe shuru hoy?,Final semester students who dropped or failed up to 12 credits can sit for supplementary exams 15 days after the result publication.,Academic
+The Variation,Last semester-e fail korle supplementary deyar rules ki?,Final semester students who dropped or failed up to 12 credits can sit for supplementary exams 15 days after the result publication.,Academic
+The Variation,12 credit-er beshi fail thakle ki supplementary deya jabe?,Final semester students who dropped or failed up to 12 credits can sit for supplementary exams 15 days after the result publication.,Academic
+The Corpus,What are the rules for the Co-Founder's Gold Medal?,"This medal is awarded to the academically best graduate in each department at the undergraduate level, where other gold medals were not awarded.",Awards
+The Variation,Co-Founder's Gold Medal kara pay?,"This medal is awarded to the academically best graduate in each department at the undergraduate level, where other gold medals were not awarded.",Awards
+The Variation,Protiti department-er top student-der ki medal deya hoy?,"This medal is awarded to the academically best graduate in each department at the undergraduate level, where other gold medals were not awarded.",Awards
+The Variation,Criteria for department-wise best student award?,"This medal is awarded to the academically best graduate in each department at the undergraduate level, where other gold medals were not awarded.",Awards
+The Corpus,What is the one-time library fee for undergraduate students?,"Undergraduate students must pay a one-time library fee of Tk. 1,500 at the time of admission.",Fees
+The Variation,Honours-e admission-er shomoy library fee koto?,"Undergraduate students must pay a one-time library fee of Tk. 1,500 at the time of admission.",Fees
+The Variation,Undergraduate library fee details?,"Undergraduate students must pay a one-time library fee of Tk. 1,500 at the time of admission.",Fees
+The Variation,Library-r fee ki protity semester-e deya lage?,"Undergraduate students must pay a one-time library fee of Tk. 1,500 at the time of admission.",Fees
+The Corpus,How many courses can I take for improvement in a Master's program?,"For a graduate program (Master's), a student may take a maximum of two courses as improvement courses.",Academic
+The Variation,Masters-e koita subject-e improvement deya jay?,"For a graduate program (Master's), a student may take a maximum of two courses as improvement courses.",Academic
+The Variation,Graduate level grade improvement limit?,"For a graduate program (Master's), a student may take a maximum of two courses as improvement courses.",Academic
+The Variation,Can I improve more than 2 courses in MBA/M.Sc?,"For a graduate program (Master's), a student may take a maximum of two courses as improvement courses.",Academic
+The Corpus,What is the deadline to sit for an improvement examination?,Students who want to improve a grade must appear at the next immediate Semester Final Examination.,Academic
+The Variation,Improvement exam kobe deya lage?,Students who want to improve a grade must appear at the next immediate Semester Final Examination.,Academic
+The Variation,Grade improvement-er time limit ki?,Students who want to improve a grade must appear at the next immediate Semester Final Examination.,Academic
+The Variation,Ami ki porer semester-e improvement dite parbo?,Students who want to improve a grade must appear at the next immediate Semester Final Examination.,Academic
+The Corpus,What is the fee for a supplementary examination?,The fees for the supplementary examination will be 20 percent higher than the regular fees per credit.,Fees
+The Variation,Supplementary exam-er fee koto?,The fees for the supplementary examination will be 20 percent higher than the regular fees per credit.,Fees
+The Variation,Supplementary exam-e ki extra taka lage?,The fees for the supplementary examination will be 20 percent higher than the regular fees per credit.,Fees
+The Variation,Regular credit fee theke supplementary fee koto beshi?,The fees for the supplementary examination will be 20 percent higher than the regular fees per credit.,Fees
+The Corpus,What is the marks distribution for a supplementary exam?,It is a 100-mark evaluation: 30 marks for performance evaluation and 70 marks for a comprehensive written examination.,Academic
+The Variation,Supplementary exam koto marks-er hoy?,It is a 100-mark evaluation: 30 marks for performance evaluation and 70 marks for a comprehensive written examination.,Academic
+The Variation,Supplementary-te ki midterm-er marks thake?,It is a 100-mark evaluation: 30 marks for performance evaluation and 70 marks for a comprehensive written examination.,Academic
+The Variation,Total marks for supplementary comprehensive exam?,It is a 100-mark evaluation: 30 marks for performance evaluation and 70 marks for a comprehensive written examination.,Academic
+The Corpus,When must I apply for course waiver or credit transfer?,Students must apply for course waiver/credit transfer within the stipulated time; it will not be granted later on.,Academic
+The Variation,Credit transfer-er apply kobe korte hoy?,Students must apply for course waiver/credit transfer within the stipulated time; it will not be granted later on.,Academic
+The Variation,Ami ki 1st year shesh korar por credit waiver pabo?,Students must apply for course waiver/credit transfer within the stipulated time; it will not be granted later on.,Academic
+The Variation,Deadline for applying for credit transfer at LU?,Students must apply for course waiver/credit transfer within the stipulated time; it will not be granted later on.,Academic
+The Corpus,Do transferred credits count towards the CGPA at LU?,"No, credits transferred from other institutions will not be counted in CGPA calculation; they will be shown as 'Waived'.",Academic
+The Variation,Transfer kora credit ki CGPA-te add hobe?,"No, credits transferred from other institutions will not be counted in CGPA calculation; they will be shown as 'Waived'.",Academic
+The Variation,Waived course-er result ki final CGPA-te thake?,"No, credits transferred from other institutions will not be counted in CGPA calculation; they will be shown as 'Waived'.",Academic
+The Variation,Does credit transfer affect my LU CGPA?,"No, credits transferred from other institutions will not be counted in CGPA calculation; they will be shown as 'Waived'.",Academic
+The Corpus,What is the admission requirement for Diploma holders?,BTEB diploma holders can be admitted to B.Sc. Engineering (EEE) and CSE departments if their CGPA is at least 2.5.,Admission
+The Variation,Diploma korar por ki EEE ba CSE-te bhorit houya jay?,BTEB diploma holders can be admitted to B.Sc. Engineering (EEE) and CSE departments if their CGPA is at least 2.5.,Admission
+The Variation,BTEB diploma thakle koto CGPA lage engineering-e?,BTEB diploma holders can be admitted to B.Sc. Engineering (EEE) and CSE departments if their CGPA is at least 2.5.,Admission
+The Variation,Can diploma students apply for CSE or EEE?,BTEB diploma holders can be admitted to B.Sc. Engineering (EEE) and CSE departments if their CGPA is at least 2.5.,Admission
+The Corpus,What is the late registration policy?,Late registration can be done after classes begin with a recommendation from the Head of the Department and payment of a late fee.,Registration
+The Variation,Class shuru houyar por registration kora jay?,Late registration can be done after classes begin with a recommendation from the Head of the Department and payment of a late fee.,Registration
+The Variation,Late registration korle ki extra taka deya lage?,Late registration can be done after classes begin with a recommendation from the Head of the Department and payment of a late fee.,Registration
+The Variation,Deadline par hoye gele registration-er niyom ki?,Late registration can be done after classes begin with a recommendation from the Head of the Department and payment of a late fee.,Registration
+The Corpus,What is the policy for readmission fees?,Students who miss two consecutive semesters must apply for readmission by paying the requisite readmission fee of the University.,Fees
+The Variation,2 semester gap dile bhorit hote koto taka lage?,Students who miss two consecutive semesters must apply for readmission by paying the requisite readmission fee of the University.,Fees
+The Variation,Readmission-er fee koto?,Students who miss two consecutive semesters must apply for readmission by paying the requisite readmission fee of the University.,Fees
+The Variation,Gap thakle abar admission nite ki extra fee deya lage?,Students who miss two consecutive semesters must apply for readmission by paying the requisite readmission fee of the University.,Fees
+The Corpus,What are the requirements for 'O' level and 'A' level students?,"For 'O' level, 5 subjects and for 'A' level, 2 subjects must be passed with at least 'B' grade in 4 and 'C' grade in 3 subjects out of 7.",Admission
+The Variation,English medium-er students-der admission rules ki?,"For 'O' level, 5 subjects and for 'A' level, 2 subjects must be passed with at least 'B' grade in 4 and 'C' grade in 3 subjects out of 7.",Admission
+The Variation,O/A level-e koto grade thakle LU-te bhorit houya jabe?,"For 'O' level, 5 subjects and for 'A' level, 2 subjects must be passed with at least 'B' grade in 4 and 'C' grade in 3 subjects out of 7.",Admission
+The Variation,Grade requirements for O and A level applicants?,"For 'O' level, 5 subjects and for 'A' level, 2 subjects must be passed with at least 'B' grade in 4 and 'C' grade in 3 subjects out of 7.",Admission
+The Corpus,How many tutorial examinations are taken in a course?,"At least two tutorial examinations must be taken, and the average of the two is treated as the final tutorial marks.",Academic
+The Variation,Ekta subject-e koita tutorial exam hoy?,"At least two tutorial examinations must be taken, and the average of the two is treated as the final tutorial marks.",Academic
+The Variation,Tutorial marks kibhabe calculate kora hoy?,"At least two tutorial examinations must be taken, and the average of the two is treated as the final tutorial marks.",Academic
+The Variation,Tutorial-er average marks ki final-e add hoy?,"At least two tutorial examinations must be taken, and the average of the two is treated as the final tutorial marks.",Academic
+The Corpus,What are the mandatory items for entering the examination hall?,Students must properly display their ID cards and bring their Admit Cards to be allowed into the examination hall.,Academic
+The Variation,Exam-er shomoy ki ki shathe rakha baddhotamuluk?,Students must properly display their ID cards and bring their Admit Cards to be allowed into the examination hall.,Academic
+The Variation,Admit card ba ID card chhara ki exam deya jabe?,Students must properly display their ID cards and bring their Admit Cards to be allowed into the examination hall.,Academic
+The Variation,What documents are required for the mid-term/final exam?,Students must properly display their ID cards and bring their Admit Cards to be allowed into the examination hall.,Academic
+The Corpus,Can students leave the examination hall early?,Candidates cannot leave the examination hall during examination hours without submitting their answer scripts.,Academic
+The Variation,Porikhkha shesh houyar age ki hall theke ber houya jay?,Candidates cannot leave the examination hall during examination hours without submitting their answer scripts.,Academic
+The Variation,Khata joma na diye ki hall theke ber hoye jabo?,Candidates cannot leave the examination hall during examination hours without submitting their answer scripts.,Academic
+The Variation,Rules for leaving the exam hall during exam hours?,Candidates cannot leave the examination hall during examination hours without submitting their answer scripts.,Academic
+The Corpus,How is a tie resolved for a Gold Medal award?,"In case of a tie, CGPA up to 4 decimal points is considered; if the tie still exists, the total marks are considered.",Awards
+The Variation,Dui jon-er CGPA same hole Gold Medal kara pabe?,"In case of a tie, CGPA up to 4 decimal points is considered; if the tie still exists, the total marks are considered.",Awards
+The Variation,Gold medal-er tie-breaking rule ki?,"In case of a tie, CGPA up to 4 decimal points is considered; if the tie still exists, the total marks are considered.",Awards
+The Variation,What happens if two students have the same CGPA for the Chancellor's medal?,"In case of a tie, CGPA up to 4 decimal points is considered; if the tie still exists, the total marks are considered.",Awards
+The Corpus,What are the responsibilities of a student regarding their degree?,"Students are responsible for complying with all degree requirements, knowing academic policies, and monitoring their own progress.",Administrative
+The Variation,Degree shesh korar jonno student-er dayitto ki ki?,"Students are responsible for complying with all degree requirements, knowing academic policies, and monitoring their own progress.",Administrative
+The Variation,Course progression ar requirements check korar dayitto kar?,"Students are responsible for complying with all degree requirements, knowing academic policies, and monitoring their own progress.",Administrative
+The Variation,Who is responsible for tracking academic progress at LU?,"Students are responsible for complying with all degree requirements, knowing academic policies, and monitoring their own progress.",Administrative
+The Corpus,What activities can disqualify a student from a Gold Medal?,Any sort of delinquent activity within the University will be regarded as a disqualification for any gold medal award.,Awards
+The Variation,Discipline vongo korle ki Gold Medal pawa jabe?,Any sort of delinquent activity within the University will be regarded as a disqualification for any gold medal award.,Awards
+The Variation,Gold medal award pabar jonno conduct kemon hote hoy?,Any sort of delinquent activity within the University will be regarded as a disqualification for any gold medal award.,Awards
+The Variation,Disqualification criteria for university awards?,Any sort of delinquent activity within the University will be regarded as a disqualification for any gold medal award.,Awards
+The Corpus,What is the waiver for GPA 4.50 in both SSC & HSC?,Students with GPA 4.50 in both SSC and HSC are eligible for a 25% tuition waiver.,Scholarship
+The Variation,Duitatei GPA 4.50 thakle koto chhar pabo?,Students with GPA 4.50 in both SSC and HSC are eligible for a 25% tuition waiver.,Scholarship
+The Variation,4.50 scholarship details for freshers?,Students with GPA 4.50 in both SSC and HSC are eligible for a 25% tuition waiver.,Scholarship
+The Variation,SSC ar HSC-te GPA 4.50 pele waiver koto?,Students with GPA 4.50 in both SSC and HSC are eligible for a 25% tuition waiver.,Scholarship
+The Corpus,What is the waiver for GPA 4.00 in both SSC & HSC?,Students with GPA 4.00 in both SSC and HSC are eligible for a 15% tuition waiver.,Scholarship
+The Variation,GPA 4.00 thakle ki kono scholarship ache?,Students with GPA 4.00 in both SSC and HSC are eligible for a 15% tuition waiver.,Scholarship
+The Variation,SSC-HSC GPA 4 scholarship percentage?,Students with GPA 4.00 in both SSC and HSC are eligible for a 15% tuition waiver.,Scholarship
+The Variation,4.00 pele koto percent tuition fee chhar pawa jay?,Students with GPA 4.00 in both SSC and HSC are eligible for a 15% tuition waiver.,Scholarship
+The Corpus,What is the waiver for GPA 3.50 in both SSC & HSC?,Students with GPA 3.50 in both SSC and HSC are eligible for a 10% tuition waiver.,Scholarship
+The Variation,GPA 3.50 holder-der jonno scholarship ki?,Students with GPA 3.50 in both SSC and HSC are eligible for a 10% tuition waiver.,Scholarship
+The Variation,Minimum koto GPA thakle waiver pawa jay?,Students with GPA 3.50 in both SSC and HSC are eligible for a 10% tuition waiver.,Scholarship
+The Variation,3.50 pele koto percent waiver thake?,Students with GPA 3.50 in both SSC and HSC are eligible for a 10% tuition waiver.,Scholarship
+The Corpus,What is the waiver if I have one Golden GPA 5.00?,"If you have GPA 5.00 in both but only one is a Golden GPA 5.00, you will get a 45% tuition waiver.",Scholarship
+The Variation,Ekta Golden A+ ar arekta simple A+ thakle waiver koto?,"If you have GPA 5.00 in both but only one is a Golden GPA 5.00, you will get a 45% tuition waiver.",Scholarship
+The Variation,SSC-te Golden GPA 5 ar HSC-te GPA 5 thakle koto chhar?,"If you have GPA 5.00 in both but only one is a Golden GPA 5.00, you will get a 45% tuition waiver.",Scholarship
+The Variation,45% waiver pabar criteria ki?,"If you have GPA 5.00 in both but only one is a Golden GPA 5.00, you will get a 45% tuition waiver.",Scholarship
+The Corpus,Can a student get multiple waivers?,"A student may be eligible for multiple categories, but they will receive only one waiver, whichever is higher.",Scholarship
+The Variation,Ami ki 2-3 ta waiver ekshathe pabo?,"A student may be eligible for multiple categories, but they will receive only one waiver, whichever is higher.",Scholarship
+The Variation,Multiple scholarship selection policy ki?,"A student may be eligible for multiple categories, but they will receive only one waiver, whichever is higher.",Scholarship
+The Variation,Shob scholarship ki eksathe add hobe?,"A student may be eligible for multiple categories, but they will receive only one waiver, whichever is higher.",Scholarship
+The Corpus,What is the waiver for teachers' children or tribal students?,"Teachers' children, tribal students, and physically disabled students are eligible for a 10% special waiver.",Scholarship
+The Variation,Shikkhok-der shontander jonno ki special chhar ache?,"Teachers' children, tribal students, and physically disabled students are eligible for a 10% special waiver.",Scholarship
+The Variation,Tribal ba disability waiver details?,"Teachers' children, tribal students, and physically disabled students are eligible for a 10% special waiver.",Scholarship
+The Variation,Minority ba disable student-der jonno scholarship koto?,"Teachers' children, tribal students, and physically disabled students are eligible for a 10% special waiver.",Scholarship
+The Corpus,Can a student change their elective courses?,"Yes, but a student may change an elective course only with the approval of the Head of the Department.",Registration
+The Variation,Elective subject change korar niyom ki?,"Yes, but a student may change an elective course only with the approval of the Head of the Department.",Registration
+The Variation,Can I switch my elective subject after registration?,"Yes, but a student may change an elective course only with the approval of the Head of the Department.",Registration
+The Corpus,What is the policy for using the library?,All students of LU are entitled to use the library and borrow books for a specific period after depositing the library fee.,Library
+The Variation,Library theke ki boi dhar neya jay?,All students of LU are entitled to use the library and borrow books for a specific period after depositing the library fee.,Library
+The Variation,Who can borrow books from the LU library?,All students of LU are entitled to use the library and borrow books for a specific period after depositing the library fee.,Library
+The Corpus,"What is the ""Medium of Examination"" at Leading University?",English is the medium of examination for all programs at Leading University.,Academic
+The Variation,Porikhkha ki English-e dite hoy?,English is the medium of examination for all programs at Leading University.,Academic
+The Variation,Can I write my exam in Bengali?,English is the medium of examination for all programs at Leading University.,Academic
+The Corpus,What are the rules for appearing in the Convocation?,Students must complete all degree requirements and apply for the graduation/convocation through the Registrar's office.,Administrative
+The Variation,Convocation-e join korte ki kora lage?,Students must complete all degree requirements and apply for the graduation/convocation through the Registrar's office.,Administrative
+The Variation,Graduation-er por convocation-er process ki?,Students must complete all degree requirements and apply for the graduation/convocation through the Registrar's office.,Administrative
+The Corpus,What is the minimum grade to pass a course?,"The minimum passing grade is ""D"" (Grade Point 2.00) for marks between 40% to 44%.",Academic
+The Variation,Pass korte koto grade lage?,"The minimum passing grade is ""D"" (Grade Point 2.00) for marks between 40% to 44%.",Academic
+The Variation,Minimum koto marks pele pass kora jay?,"The minimum passing grade is ""D"" (Grade Point 2.00) for marks between 40% to 44%.",Academic
+The Variation,40 marks-e ki pass hobe?,"The minimum passing grade is ""D"" (Grade Point 2.00) for marks between 40% to 44%.",Academic
+Negative Sample,Aajker weather kemon?,"Dukkhibito, ami shudhu Leading University-r academic ebong administrative bishoye shahajyo korte pari.",Out-of-Scope
+Negative Sample,Sylhet-er best restaurant konta?,I am an AI assistant for Leading University helpdesk. I cannot provide information on restaurants.,Out-of-Scope
+Negative Sample,Recipe for making Biryani?,"My knowledge base is limited to university-related queries. Please ask about LU admissions, fees, or policies.",Out-of-Scope
+Negative Sample,Cricket score koto?,I am programmed to assist with LU university helpdesk queries only.,Out-of-Scope
+The Corpus,How to contact the IT support at LU?,You can contact IT support via email at ithelpdesk@lus.ac.bd or visit the IT office in the administrative building.,Support
+The Variation,IT office kothay?,You can contact IT support via email at ithelpdesk@lus.ac.bd or visit the IT office in the administrative building.,Support
+The Variation,Internet ba portal-e problem hole kar sathe kotha bolbo?,You can contact IT support via email at ithelpdesk@lus.ac.bd or visit the IT office in the administrative building.,Support
+The Corpus,Where can I find the class routine?,Class routines are published on the university's official website and also posted on the departmental notice boards.,Academic
+The Variation,Class routine kobe dibe?,Class routines are published on the university's official website and also posted on the departmental notice boards.,Academic
+The Variation,Routine kothay pawa jay?,Class routines are published on the university's official website and also posted on the departmental notice boards.,Academic
+Negative Sample,How to recharge my phone?,"Sorry, I am a helpdesk bot for Leading University. I cannot help with mobile recharging.",Out-of-Scope
+Negative Sample,Movie ticket booking in Sylhet?,I am only programmed to provide university-related information. Please ask about LU fees or admissions.,Out-of-Scope
+Negative Sample,Best laptop for coding?,I am an AI assistant for LU helpdesk. I cannot provide hardware recommendations.,Out-of-Scope
+The Corpus,What is the policy for using the university transport?,Students must carry their valid transport ID card to use the university bus service.,Transport
+The Variation,Bus-e uthte ki kono card lage?,Students must carry their valid transport ID card to use the university bus service.,Transport
+The Variation,Bus card chara ki varsity bus-e utha jabe?,Students must carry their valid transport ID card to use the university bus service.,Transport
+The Corpus,Can I pay my semester fees through a bank?,"Yes, students can pay their fees at designated bank branches or through the university's online payment gateway.",Fees
+The Variation,Bank-e ki fee joma deya jay?,"Yes, students can pay their fees at designated bank branches or through the university's online payment gateway.",Fees
+The Variation,Online chara ar ki bhabe fee deya jay?,"Yes, students can pay their fees at designated bank branches or through the university's online payment gateway.",Fees
+The Corpus,What is the dress code for students at LU?,Students are expected to wear decent and appropriate clothing that aligns with the university's disciplinary rules.,Disciplinary
+The Variation,Varsity-te ki kono specific uniform ache?,Students are expected to wear decent and appropriate clothing that aligns with the university's disciplinary rules.,Disciplinary
+The Variation,Kibhabe dress pore varsity-te asha uchit?,Students are expected to wear decent and appropriate clothing that aligns with the university's disciplinary rules.,Disciplinary
+Negative Sample,How to cook Chicken Biryani?,"Sorry, I am a specialized AI for Leading University's helpdesk. I cannot provide cooking recipes.",Out-of-Scope
+Negative Sample,Best places to visit in Sylhet for a vacation?,My knowledge is limited to Leading University's academic and administrative information.,Out-of-Scope
+Negative Sample,How can I earn money online?,"I am programmed to assist with LU-related queries only, such as admissions and fees.",Out-of-Scope
+Negative Sample,What is the latest iPhone price in Bangladesh?,I cannot provide information on commercial products. Please ask about LU courses or scholarships.,Out-of-Scope
+Negative Sample,Can you tell me a joke?,I am here to assist you with Leading University helpdesk services. Do you have any university-related questions?,Out-of-Scope
+Negative Sample,Kothay bhalo khabar pawa jay?,I am an AI assistant for Leading University. I don't have information about local restaurants.,Out-of-Scope
+Negative Sample,Ajker khobor ki?,I can only provide updates and information regarding Leading University.,Out-of-Scope
+Negative Sample,How to fix a Windows update error?,"For technical support related to the university portal, I can help. For general PC issues, I cannot.",Out-of-Scope
+Negative Sample,Who won the match yesterday?,I am focused on providing academic and administrative support for Leading University students.,Out-of-Scope
+Negative Sample,Give me a workout routine for beginners.,Please consult a fitness expert. I can only assist you with LU academic routines or policies.,Out-of-Scope
+The Corpus,What is the total fee for the B.Sc. in CSE program?,"The total fee for the CSE program (160 credits) is Tk. 5,15,764.",Fees
+The Variation,CSE-te total koto taka khoroch hobe?,"The total fee for the CSE program (160 credits) is Tk. 5,15,764.",Fees
+The Variation,CSE credit and total payable amount?,"The total fee for the CSE program (160 credits) is Tk. 5,15,764.",Fees
+The Corpus,What is the total fee for the BBA program?,"The total fee for the BBA program (141 credits) is Tk. 4,90,264.",Fees
+The Variation,BBA-r total fee structure koto?,"The total fee for the BBA program (141 credits) is Tk. 4,90,264.",Fees
+The Variation,Leading University BBA total cost?,"The total fee for the BBA program (141 credits) is Tk. 4,90,264.",Fees
+The Corpus,What is the admission fee for undergraduate programs?,"The one-time admission fee for all undergraduate programs is Tk. 22,000.",Fees
+The Variation,Honours-e bhorit hote admission fee koto?,"The one-time admission fee for all undergraduate programs is Tk. 22,000.",Fees
+The Variation,Undergraduate admission fee (one time)?,"The one-time admission fee for all undergraduate programs is Tk. 22,000.",Fees
+The Corpus,What is the total fee for the Architecture program?,"The total fee for Architecture (198 credits) is Tk. 7,01,164.",Fees
+The Variation,Architecture porte mot koto taka lage?,"The total fee for Architecture (198 credits) is Tk. 7,01,164.",Fees
+The Variation,LU Architecture program cost details?,"The total fee for Architecture (198 credits) is Tk. 7,01,164.",Fees
+The Corpus,What is the per-credit tuition fee for LLB?,"The tuition fee for the LLB program is Tk. 2,200 per credit.",Fees
+The Variation,LLB-r per credit fee koto?,"The tuition fee for the LLB program is Tk. 2,200 per credit.",Fees
+The Variation,Law department credit cost?,"The tuition fee for the LLB program is Tk. 2,200 per credit.",Fees
+The Corpus,What is the semester fee for LLB students?,"The semester fee for LLB is Tk. 6,000, and the transport fee is Tk. 5,250 per semester.",Fees
+The Variation,LLB semester fee ar transport fee koto?,"The semester fee for LLB is Tk. 6,000, and the transport fee is Tk. 5,250 per semester.",Fees
+The Variation,LLB program-er transport ar semester fee details?,"The semester fee for LLB is Tk. 6,000, and the transport fee is Tk. 5,250 per semester.",Fees
+The Corpus,What is the total fee for the MBA program?,"The total fee for the MBA program (61 credits) is Tk. 1,36,600.",Fees
+The Variation,Masters (MBA) porte total koto taka lage?,"The total fee for the MBA program (61 credits) is Tk. 1,36,600.",Fees
+The Variation,MBA total fees and credit hours?,"The total fee for the MBA program (61 credits) is Tk. 1,36,600.",Fees
+The Corpus,What is the one-time library fee for undergraduates?,"The one-time library fee for undergraduate students is Tk. 1,500.",Fees
+The Variation,Undergraduate-der library fee koto?,"The one-time library fee for undergraduate students is Tk. 1,500.",Fees
+The Variation,Bhorit houyar shomoy library-r jonno koto deya lage?,"The one-time library fee for undergraduate students is Tk. 1,500.",Fees
+The Corpus,What is the total fee for M.Sc. in CSE (Non-CSE background)?,"For students with a Non-CSE background, the total fee for M.Sc. in CSE (57 credits) is Tk. 1,54,250.",Fees
+The Variation,Non-CSE background theke M.Sc (CSE) korle koto taka lage?,"For students with a Non-CSE background, the total fee for M.Sc. in CSE (57 credits) is Tk. 1,54,250.",Fees
+The Variation,M.Sc in CSE (Non-CSE) total credit and fees?,"For students with a Non-CSE background, the total fee for M.Sc. in CSE (57 credits) is Tk. 1,54,250.",Fees
+The Corpus,What is the lab fee per semester for Civil Engineering?,"The lab fee for Civil Engineering is Tk. 2,700 per semester.",Fees
+The Variation,Civil engineering-er lab fee koto?,"The lab fee for Civil Engineering is Tk. 2,700 per semester.",Fees
+The Variation,Civil-e per semester lab charge koto?,"The lab fee for Civil Engineering is Tk. 2,700 per semester.",Fees
+The Corpus,What is the total fee for B.Sc. in EEE?,"The total fee for the EEE program (160 credits) is Tk. 4,97,764.",Fees
+The Variation,EEE porte total koto taka khoroch hobe?,"The total fee for the EEE program (160 credits) is Tk. 4,97,764.",Fees
+The Variation,EEE program cost and total credits?,"The total fee for the EEE program (160 credits) is Tk. 4,97,764.",Fees
+The Corpus,What is the total fee for the B.A. (Honours) in Bangla program?,"The total fee for the Bangla program (122 credits) is Tk. 2,40,244.",Fees
+The Variation,Bangla-te Honours korte total koto taka lage?,"The total fee for the Bangla program (122 credits) is Tk. 2,40,244.",Fees
+The Variation,Bangla department-er total fee structure koto?,"The total fee for the Bangla program (122 credits) is Tk. 2,40,244.",Fees
+The Corpus,What is the total fee for B.Sc. (Honours) in BTHM?,"The total fee for BTHM (140 credits) is Tk. 4,45,764.",Fees
+The Variation,BTHM (Tourism & Hospitality) porte koto khoroch hoy?,"The total fee for BTHM (140 credits) is Tk. 4,45,764.",Fees
+The Variation,BTHM total payable amount details?,"The total fee for BTHM (140 credits) is Tk. 4,45,764.",Fees
+The Corpus,What is the per-credit fee for the Bangla program?,The tuition fee for the Bangla program is Tk. 840 per credit.,Fees
+The Variation,Bangla-r per credit fee koto?,The tuition fee for the Bangla program is Tk. 840 per credit.,Fees
+The Variation,Lowest credit fee kon department-er?,The tuition fee for the Bangla program is Tk. 840 per credit.,Fees
+The Corpus,What is the total fee for M.Sc. in CSE (CSE Background)?,"For students with a CSE background, the total fee for M.Sc. in CSE (36 credits) is Tk. 1,03,200.",Fees
+The Variation,CSE background thakle Masters korte koto lage?,"For students with a CSE background, the total fee for M.Sc. in CSE (36 credits) is Tk. 1,03,200.",Fees
+The Variation,M.Sc in CSE (Regular) total fee and credits?,"For students with a CSE background, the total fee for M.Sc. in CSE (36 credits) is Tk. 1,03,200.",Fees
+The Corpus,What is the total fee for the MPH program?,"The total fee for the Master in Public Health (MPH) program (60 credits) is Tk. 1,74,000.",Fees
+The Variation,MPH-er total khoroch koto?,"The total fee for the Master in Public Health (MPH) program (60 credits) is Tk. 1,74,000.",Fees
+The Variation,Public Health-e Masters korte koto taka joma deya lage?,"The total fee for the Master in Public Health (MPH) program (60 credits) is Tk. 1,74,000.",Fees
+The Corpus,What are the one-time fees for MPH?,"Along with admission fees, MPH students pay a one-time lab fee of Tk. 2,000 and a one-time library fee of Tk. 1,000.",Fees
+The Variation,MPH-er extra ba one-time fee ki ki ache?,"Along with admission fees, MPH students pay a one-time lab fee of Tk. 2,000 and a one-time library fee of Tk. 1,000.",Fees
+The Variation,MPH lab fee and library fee (one time)?,"Along with admission fees, MPH students pay a one-time lab fee of Tk. 2,000 and a one-time library fee of Tk. 1,000.",Fees
+The Corpus,What is the total fee for the EMBA program?,"The total fee for the Executive MBA (EMBA) program (52 credits) is Tk. 1,22,200.",Fees
+The Variation,EMBA-te total koto taka lage?,"The total fee for the Executive MBA (EMBA) program (52 credits) is Tk. 1,22,200.",Fees
+The Variation,Executive MBA cost and credit details?,"The total fee for the Executive MBA (EMBA) program (52 credits) is Tk. 1,22,200.",Fees
+The Corpus,What is the total fee for the MA in English program?,"The total fee for the MA in English program (42 credits) is Tk. 95,000.",Fees
+The Variation,English-e Masters (MA) korte total koto taka lage?,"The total fee for the MA in English program (42 credits) is Tk. 95,000.",Fees
+The Variation,MA in English credit and total fee structure?,"The total fee for the MA in English program (42 credits) is Tk. 95,000.",Fees
+The Corpus,What is the total fee for the LLM program?,"The total fee for the LLM program (42 credits) is Tk. 1,01,300.",Fees
+The Variation,LLM porte total koto taka khoroch hobe?,"The total fee for the LLM program (42 credits) is Tk. 1,01,300.",Fees
+The Variation,Masters of Law (LLM) total payable amount?,"The total fee for the LLM program (42 credits) is Tk. 1,01,300.",Fees
+The Corpus,What is the semester and transport fee for LLM?,"For LLM, the semester fee is Tk. 6,000 and the transport fee is Tk. 4,500 per semester.",Fees
+The Variation,LLM-er semester fee ar bus vhara koto?,"For LLM, the semester fee is Tk. 6,000 and the transport fee is Tk. 4,500 per semester.",Fees
+The Variation,LLM program transport and semester charges?,"For LLM, the semester fee is Tk. 6,000 and the transport fee is Tk. 4,500 per semester.",Fees
+The Corpus,What is the total fee for MA in Islamic Studies (Graduate)?,"The total fee for MA in Islamic Studies (60 credits) is Tk. 57,000.",Fees
+The Variation,Islamic Studies-e Masters korte mot koto taka lage?,"The total fee for MA in Islamic Studies (60 credits) is Tk. 57,000.",Fees
+The Variation,Graduate Islamic Studies total fee details?,"The total fee for MA in Islamic Studies (60 credits) is Tk. 57,000.",Fees
+The Corpus,What is the per-credit fee for MA in Islamic Studies?,The tuition fee for MA in Islamic Studies is Tk. 300 per credit.,Fees
+The Variation,Islamic Studies Masters-e credit fee koto?,The tuition fee for MA in Islamic Studies is Tk. 300 per credit.,Fees
+The Variation,Lowest credit fee for graduate programs?,The tuition fee for MA in Islamic Studies is Tk. 300 per credit.,Fees

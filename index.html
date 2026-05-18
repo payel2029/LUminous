@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUminous AI - Leading University Helpdesk</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        .custom-scrollbar::-webkit-scrollbar { width: 6px; }
+        .custom-scrollbar::-webkit-scrollbar-track { background: #1f2937; }
+        .custom-scrollbar::-webkit-scrollbar-thumb { background: #4b5563; border-radius: 3px; }
+    </style>
+</head>
+<body class="bg-[#111827] text-gray-100 font-sans h-screen flex flex-col justify-between">
+
+    <header class="bg-[#1f2937] border-b border-gray-700 px-6 py-4 flex items-center justify-between shadow-md">
+        <div class="flex items-center space-x-3">
+            <div class="bg-[#006a4e] text-white p-2 rounded-lg shadow-inner">
+                <i class="fa-solid fa-graduation-cap text-xl"></i>
+            </div>
+            <div>
+                <h1 class="text-lg font-bold tracking-wide">LUminous AI</h1>
+                <p class="text-xs text-gray-400">Phase 2: Hybrid RAG System</p>
+            </div>
+        </div>
+        <div class="flex items-center space-x-2">
+            <span class="flex h-3 w-3 relative">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
+            </span>
+            <span class="text-xs text-emerald-400 font-medium tracking-wider uppercase">Live Connection</span>
+        </div>
+    </header>
+
+    <main class="flex-1 overflow-y-auto p-4 md:p-8 space-y-6 custom-scrollbar" id="chat-container">
+        <div class="max-w-3xl mx-auto text-center my-12" id="welcome-screen">
+            <h2 class="text-3xl md:text-4xl font-extrabold text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 to-teal-500 mb-3">
+                How can I help you today?
+            </h2>
+            <p class="text-gray-400 text-sm max-w-md mx-auto">
+                Ask me about Leading University admission fees, waiver policies, or department rules.
+            </p>
+        </div>
+        <div class="max-w-3xl mx-auto space-y-6" id="chat-wrapper"></div>
+    </main>
+
+    <footer class="bg-[#111827] border-t border-gray-800 p-4 sticky bottom-0">
+        <div class="max-w-3xl mx-auto">
+            <form id="chat-form" class="relative flex items-center">
+                <input 
+                    type="text" 
+                    id="user-input"
+                    placeholder="Message LUminous AI..." 
+                    autocomplete="off"
+                    class="w-full bg-[#1f2937] text-gray-100 placeholder-gray-500 text-sm rounded-xl pl-4 pr-12 py-4 focus:outline-none focus:ring-2 focus:ring-emerald-500 focus:bg-[#252f3f] transition-all shadow-lg"
+                />
+                <button type="submit" class="absolute right-3 p-2 bg-[#006a4e] hover:bg-emerald-600 rounded-lg text-white transition-colors">
+                    <i class="fa-solid fa-paper-plane text-sm"></i>
+                </button>
+            </form>
+            <p class="text-center text-[10px] text-gray-500 mt-2">Domain-specific chatbot strictly constrained to institutional datasets.</p>
+        </div>
+    </footer>
+
+    <script>
+        const chatForm = document.getElementById('chat-form');
+        const userInput = document.getElementById('user-input');
+        const chatWrapper = document.getElementById('chat-wrapper');
+        const welcomeScreen = document.getElementById('welcome-screen');
+        const chatContainer = document.getElementById('chat-container');
+
+        function appendMessage(sender, text, category = null, score = null, status = null) {
+            if (welcomeScreen) welcomeScreen.style.display = 'none';
+
+            const msgDiv = document.createElement('div');
+            msgDiv.className = `flex ${sender === 'user' ? 'justify-end' : 'justify-start'}`;
+
+            if (sender === 'user') {
+                msgDiv.innerHTML = `<div class="bg-[#252f3f] text-gray-100 max-w-[85%] rounded-2xl px-4 py-3 text-sm shadow-md">${text}</div>`;
+            } else {
+                let metricsHTML = '';
+                if (category && score) {
+                    metricsHTML = `
+                        <div class="flex flex-wrap gap-3 mt-2 pt-2 border-t border-gray-800 text-[10px] font-mono text-gray-400">
+                            <span><i class="fa-solid fa-tags text-emerald-500 mr-1"></i> ${category}</span>
+                            <span><i class="fa-solid fa-chart-line text-emerald-500 mr-1"></i> SCORE: ${score}</span>
+                            <span class="text-gray-500">[${status}]</span>
+                        </div>
+                    `;
+                }
+
+                msgDiv.innerHTML = `
+                    <div class="flex items-start space-x-3 max-w-[90%] md:max-w-2xl">
+                        <div class="bg-[#006a4e] text-white p-2 rounded-xl text-xs shadow-md"><i class="fa-solid fa-robot"></i></div>
+                        <div class="bg-[#1f2937] border border-gray-800 text-gray-200 rounded-2xl px-5 py-3 text-sm shadow-md">
+                            <div class="whitespace-pre-line">${text}</div>
+                            ${metricsHTML}
+                        </div>
+                    </div>
+                `;
+            }
+
+            chatWrapper.appendChild(msgDiv);
+            chatContainer.scrollTo({ top: chatContainer.scrollHeight, behavior: 'smooth' });
+        }
+
+        chatForm.addEventListener('submit', async (e) => {
+            e.preventDefault();
+            const message = userInput.value.trim();
+            if (!message) return;
+
+            appendMessage('user', message);
+            userInput.value = '';
+
+            const loadingId = 'loading-' + Date.now();
+            const loadingDiv = document.createElement('div');
+            loadingDiv.id = loadingId;
+            loadingDiv.className = "flex justify-start items-center space-x-3 p-2";
+            loadingDiv.innerHTML = `
+                <div class="bg-[#006a4e] text-white p-2 rounded-xl text-xs"><i class="fa-solid fa-robot"></i></div>
+                <div class="text-xs text-gray-500"><i class="fa-solid fa-circle-notch animate-spin mr-2"></i>Analyzing knowledge base...</div>
+            `;
+            chatWrapper.appendChild(loadingDiv);
+
+            try {
+                // REAL FETCH CALL: Local API endpoint mapping
+                const response = await fetch('http://127.0.0.1:8000/chat', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ message: message })
+                });
+                
+                const data = await response.json();
+                document.getElementById(loadingId).remove();
+                
+                // Real data render
+                appendMessage('bot', data.answer, data.category, data.score, data.status);
+
+            } catch (error) {
+                document.getElementById(loadingId).remove();
+                appendMessage('bot', "❌ Error: Cannot reach python backend service. Run FastAPI server first.");
+            }
+        });
+    </script>
+</body>
+</html>
